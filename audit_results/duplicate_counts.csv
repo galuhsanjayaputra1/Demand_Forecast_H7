@@ -1,0 +1,3 @@
+Scenario,Raw_rows,Valid_rows,Panel_rows
+Retained,1048575,1037336,639883
+Deduplicated,926152,924272,639883

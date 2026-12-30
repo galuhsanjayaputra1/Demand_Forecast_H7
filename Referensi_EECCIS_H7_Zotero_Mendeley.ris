@@ -1,0 +1,356 @@
+TY  - JOUR
+ID  - 1
+TI  - Retail forecasting: Research and practice
+AU  - Fildes, R.
+AU  - Ma, S.
+AU  - Kolassa, S.
+PY  - 2022
+JO  - International Journal of Forecasting
+VL  - 38
+IS  - 4
+SP  - 1283–1318
+DO  - 10.1016/j.ijforecast.2019.06.004
+ER  - 
+
+TY  - JOUR
+ID  - 2
+TI  - On the categorization of demand patterns
+AU  - Syntetos, A. A.
+AU  - Boylan, J. E.
+AU  - Croston, J. D.
+PY  - 2005
+JO  - Journal of the Operational Research Society
+VL  - 56
+IS  - 5
+SP  - 495–503
+DO  - 10.1057/palgrave.jors.2601841
+ER  - 
+
+TY  - JOUR
+ID  - 3
+TI  - Intermittent demand: Linking forecasting to inventory obsolescence
+AU  - Teunter, R. H.
+AU  - Syntetos, A. A.
+AU  - Babai, M. Z.
+PY  - 2011
+JO  - European Journal of Operational Research
+VL  - 214
+IS  - 3
+SP  - 606–615
+DO  - 10.1016/j.ejor.2011.05.018
+ER  - 
+
+TY  - JOUR
+ID  - 4
+TI  - Machine learning algorithms in intermittent demand forecasting: A review
+AU  - Giannopoulos, P. G.
+AU  - Dasaklis, T. K.
+AU  - Tsantilis, I.
+AU  - Patsakis, C.
+PY  - 2025
+JO  - International Journal of Production Research
+DO  - 10.1080/00207543.2025.2578701
+ER  - 
+
+TY  - JOUR
+ID  - 5
+TI  - Principles and algorithms for forecasting groups of time series: Locality and globality
+AU  - Montero-Manso, P.
+AU  - Hyndman, R. J.
+PY  - 2021
+JO  - International Journal of Forecasting
+VL  - 37
+IS  - 4
+SP  - 1632–1653
+DO  - 10.1016/j.ijforecast.2021.03.004
+ER  - 
+
+TY  - JOUR
+ID  - 6
+TI  - M5 accuracy competition: Results, findings, and conclusions
+AU  - Makridakis, S.
+AU  - Spiliotis, E.
+AU  - Assimakopoulos, V.
+PY  - 2022
+JO  - International Journal of Forecasting
+VL  - 38
+IS  - 4
+SP  - 1346–1364
+DO  - 10.1016/j.ijforecast.2021.11.013
+ER  - 
+
+TY  - CONF
+ID  - 7
+TI  - XGBoost: A scalable tree boosting system
+AU  - Chen, T.
+AU  - Guestrin, C.
+PY  - 2016
+JO  - in Proc. 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, San Francisco, CA, USA
+SP  - 785–794
+DO  - 10.1145/2939672.2939785
+ER  - 
+
+TY  - JOUR
+ID  - 8
+TI  - Random forests
+AU  - Breiman, L.
+PY  - 2001
+JO  - Machine Learning
+VL  - 45
+SP  - 5–32
+DO  - 10.1023/A:1010933404324
+ER  - 
+
+TY  - JOUR
+ID  - 9
+TI  - Combining probabilistic forecasts of intermittent demand
+AU  - Wang, S.
+AU  - Kang, Y.
+AU  - Petropoulos, F.
+PY  - 2024
+JO  - European Journal of Operational Research
+VL  - 315
+IS  - 3
+SP  - 1038–1048
+DO  - 10.1016/j.ejor.2024.01.032
+ER  - 
+
+TY  - JOUR
+ID  - 10
+TI  - A forecasting method of multi-category product sales: analysis and application
+AU  - Wang, J.
+AU  - Luo, L.
+PY  - 2023
+JO  - Management System Engineering
+VL  - 2
+DO  - 10.1007/s44176-023-00012-9
+ER  - 
+
+TY  - CONF
+ID  - 11
+TI  - E-Commerce Inventory Management System Using Machine Learning Approach
+AU  - Pramodhini R.
+AU  - Kumar, S.
+AU  - Bhardwaj, S.
+AU  - Agrahari, N.
+AU  - Pandey, S.
+AU  - Harakannanavar, S. S.
+PY  - 2023
+JO  - in Proc. 2023 Int. Conf. Data Science and Network Security (ICDSNS)
+DO  - 10.1109/ICDSNS58469.2023.10245500
+ER  - 
+
+TY  - JOUR
+ID  - 12
+TI  - Demand Prediction and Apparel Production Management Using AI-Based Decision Tree
+AU  - Ariyanto, I. H.
+AU  - Chamid, A. A.
+AU  - Fiati, R.
+PY  - 2025
+JO  - Bit-Tech
+VL  - 8
+IS  - 1
+SP  - 59–67
+DO  - 10.32877/bt.v8i1.2325
+ER  - 
+
+TY  - JOUR
+ID  - 13
+TI  - Peramalan Kebutuhan Obat Menggunakan XGBoost Studi Kasus pada Rumah Sakit XYZ
+AU  - Alhamdi, M. D. A.
+AU  - Herman
+AU  - Astuti, W.
+PY  - 2023
+JO  - Indonesian Journal of Computer Science
+VL  - 12
+IS  - 5
+SP  - 2757–2764
+DO  - 10.33022/ijcs.v12i5.3344
+ER  - 
+
+TY  - JOUR
+ID  - 14
+TI  - Prediksi Permintaan Obat Menggunakan Time Series dan Machine Learning untuk Sistem Peringatan Dini Ketersediaan Obat
+AU  - Satriadi, M.
+AU  - Rusdah
+PY  - 2026
+JO  - SKANIKA: Sistem Komputer dan Teknik Informatika
+VL  - 9
+IS  - 2
+SP  - 385–395
+DO  - 10.36080/skanika.v9i2.3928
+ER  - 
+
+TY  - BOOK
+ID  - 15
+TI  - CRISP-DM 1.0: Step-by-Step Data Mining Guide
+AU  - Chapman, P.
+AU  - Clinton, J.
+AU  - Kerber, R.
+AU  - Khabaza, T.
+AU  - Reinartz, T.
+AU  - Shearer, C.
+AU  - Wirth, R.
+PY  - 2000
+PB  - SPSS Inc.
+UR  - https://www.dataprix.com/files/CRISP-DM.pdf
+ER  - 
+
+TY  - ELEC
+ID  - 16
+TI  - CRISP-DM Process Diagram.png
+AU  - Jensen, K.
+PY  - 2012
+JO  - Wikimedia Commons
+UR  - https://commons.wikimedia.org/wiki/File:CRISP-DM_Process_Diagram.png
+ER  - 
+
+TY  - ELEC
+ID  - 17
+TI  - Forecasts for Product Demand
+AU  - Zhao, F.
+PY  - 2017
+JO  - Kaggle
+UR  - https://www.kaggle.com/datasets/felixzhao/productdemandforecasting
+ER  - 
+
+TY  - BOOK
+ID  - 18
+TI  - Forecasting: Principles and Practice
+AU  - Hyndman, R. J.
+AU  - Athanasopoulos, G.
+PY  - 2021
+PB  - OTexts
+UR  - https://otexts.com/fpp3/tscv.html
+ER  - 
+
+TY  - JOUR
+ID  - 19
+TI  - Evaluating time series forecasting models: an empirical study on performance estimation methods
+AU  - Cerqueira, V.
+AU  - Torgo, L.
+AU  - Mozetič, I.
+PY  - 2020
+JO  - Machine Learning
+VL  - 109
+SP  - 1997–2028
+DO  - 10.1007/s10994-020-05910-7
+ER  - 
+
+TY  - JOUR
+ID  - 20
+TI  - Advantages of the MAD/Mean ratio over the MAPE
+AU  - Kolassa, S.
+AU  - Schütz, W.
+PY  - 2007
+JO  - Foresight: The International Journal of Applied Forecasting
+IS  - 6
+SP  - 40–43
+ER  - 
+
+TY  - ELEC
+ID  - 21
+TI  - WAPE: Weighted absolute percentage error
+AU  - Hyndman, R. J.
+PY  - 2025
+JO  - Hyndsight
+UR  - https://robjhyndman.com/hyndsight/wape.html
+ER  - 
+
+TY  - JOUR
+ID  - 22
+TI  - Optimising hospital pharmacy inventory for high-value, intermittent-demand drugs using a machine-learning approach with LightGBM-Tweedie regression: a single-centre, retrospective study
+AU  - Liu, Y.
+AU  - Zhou, M.
+AU  - Yu, J.
+AU  - An, Y.
+AU  - Nie, G.
+AU  - Ji, Z.
+AU  - Wang, L.
+PY  - 2026
+JO  - BMJ Open
+VL  - 16
+DO  - 10.1136/bmjopen-2026-119366
+ER  - 
+
+TY  - CONF
+ID  - 23
+TI  - A unified approach to interpreting model predictions
+AU  - Lundberg, S. M.
+AU  - Lee, S.-I.
+PY  - 2017
+JO  - in Advances in Neural Information Processing Systems 30
+SP  - 4765–4774
+ER  - 
+
+TY  - JOUR
+ID  - 24
+TI  - Forecasting inventory for the state-wide pharmaceutical service of South Australia
+AU  - Rushton, R.
+AU  - Lorraine, O.
+AU  - Tiong, J.
+AU  - Karim, M.
+AU  - Dixon, R.
+AU  - Greenshields, W.
+AU  - Marotti, R.
+AU  - Bretaña, N. A.
+PY  - 2023
+JO  - Procedia Computer Science
+VL  - 219
+SP  - 1257–1264
+DO  - 10.1016/j.procs.2023.01.409
+ER  - 
+
+TY  - JOUR
+ID  - 25
+TI  - Optimizing inventory control through a data-driven and model-independent framework
+AU  - Theodorou, E.
+AU  - Spiliotis, E.
+AU  - Assimakopoulos, V.
+PY  - 2023
+JO  - EURO Journal on Transportation and Logistics
+VL  - 12
+DO  - 10.1016/j.ejtl.2022.100103
+ER  - 
+
+TY  - JOUR
+ID  - 26
+TI  - A temporally validated machine learning framework for predicting anti-tuberculosis drug stockouts: A synthetic-data evaluation
+AU  - Asyhadi, A.
+AU  - Sinaga, R.
+AU  - Candraningtias, W.
+PY  - 2026
+JO  - Journal of Applied Informatics and Computing
+VL  - 10
+IS  - 5
+SP  - 4523–4533
+DO  - 10.30871/jaic.v10i5.14092
+ER  - 
+
+TY  - JOUR
+ID  - 27
+TI  - On the use of logistics data to anticipate drugs shortages through data mining
+AU  - Nguyen, A.
+AU  - Bougacha, O.
+AU  - Lekens, B.
+AU  - Lamouri, S.
+AU  - Pellerin, R.
+AU  - Couvreur, C.
+PY  - 2023
+JO  - Procedia Computer Science
+VL  - 219
+SP  - 949–956
+DO  - 10.1016/j.procs.2023.01.371
+ER  - 
+
+TY  - JOUR
+ID  - 28
+TI  - Drug demand forecasting for hospital pharmacies using temporal hierarchies
+AU  - Barrow, D.
+AU  - Kourentzes, N.
+AU  - Utley, M.
+AU  - Kirkland, H.
+PY  - 2026
+JO  - Journal of the Operational Research Society
+DO  - 10.1080/01605682.2026.2620515
+ER  - 

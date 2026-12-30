@@ -1,0 +1,185 @@
+Model,Feature,Mean_Abs_SHAP,Scale
+XGBoost,num__mean_364,3935.424072265625,raw units
+XGBoost,num__hist_mean,3503.594482421875,raw units
+XGBoost,num__mean_182,2513.254150390625,raw units
+XGBoost,num__std_182,627.7980346679688,raw units
+XGBoost,num__mean_84,584.8432006835938,raw units
+XGBoost,num__product_mean84,393.3343811035156,raw units
+XGBoost,num__avg_positive_84,316.63446044921875,raw units
+XGBoost,num__product_mean28,296.775634765625,raw units
+XGBoost,num__weekly_lag_28,290.7247009277344,raw units
+XGBoost,num__weekly_lag_364,280.99249267578125,raw units
+XGBoost,num__hist_positive_rate,238.1804656982422,raw units
+XGBoost,num__std_7,231.7334747314453,raw units
+XGBoost,num__std_84,219.0489501953125,raw units
+XGBoost,num__tsb_7,208.96710205078125,raw units
+XGBoost,num__week_sin,202.7216796875,raw units
+XGBoost,num__tsb_occurrence,191.2818145751953,raw units
+XGBoost,num__ratio_mean28_182,178.32940673828125,raw units
+XGBoost,num__tsb_size,168.11447143554688,raw units
+XGBoost,num__mean_28,166.13043212890625,raw units
+XGBoost,num__ewm_28,165.5283966064453,raw units
+XGBoost,num__ratio_mean7_84,148.95541381835938,raw units
+XGBoost,num__week_cos,144.59872436523438,raw units
+XGBoost,num__rate_positive_182,141.55410766601562,raw units
+XGBoost,num__month_sin,138.47537231445312,raw units
+XGBoost,num__days_since_positive,105.14055633544922,raw units
+XGBoost,num__last_positive_qty,105.05506896972656,raw units
+XGBoost,num__product_share28,94.81095886230469,raw units
+XGBoost,num__mean_56,91.08024597167969,raw units
+XGBoost,num__ewm_84,84.34420776367188,raw units
+XGBoost,num__mean_14,79.7939682006836,raw units
+XGBoost,num__age_days,72.69995880126953,raw units
+XGBoost,num__mean_7,67.03755187988281,raw units
+XGBoost,num__std_28,48.02064895629883,raw units
+XGBoost,cat__Warehouse_Whse_S,45.58927917480469,raw units
+XGBoost,num__weekly_lag_7,41.11561584472656,raw units
+XGBoost,num__positive_days_28,40.87174987792969,raw units
+XGBoost,num__month_cos,40.728702545166016,raw units
+XGBoost,num__rate_positive_84,40.678916931152344,raw units
+XGBoost,cat__Warehouse_Whse_J,31.625381469726562,raw units
+XGBoost,num__lag_0,11.660228729248047,raw units
+XGBoost,cat__Warehouse_Whse_C,11.597363471984863,raw units
+XGBoost,num__lag_28,7.512298583984375,raw units
+XGBoost,num__lag_56,3.9804110527038574,raw units
+XGBoost,num__lag_14,2.375140428543091,raw units
+XGBoost,num__has_annual_lag,2.079955816268921,raw units
+XGBoost,cat__Product_Category_Category_007,1.9381134510040283,raw units
+XGBoost,num__lag_7,0.33338651061058044,raw units
+XGBoost,cat__Warehouse_Whse_A,0.0,raw units
+XGBoost,cat__Product_Category_Category_002,0.0,raw units
+XGBoost,cat__Product_Category_Category_013,0.0,raw units
+XGBoost,cat__Product_Category_Category_012,0.0,raw units
+XGBoost,cat__Product_Category_Category_011,0.0,raw units
+XGBoost,cat__Product_Category_Category_010,0.0,raw units
+XGBoost,cat__Product_Category_Category_009,0.0,raw units
+XGBoost,cat__Product_Category_Category_008,0.0,raw units
+XGBoost,cat__Product_Category_Category_006,0.0,raw units
+XGBoost,cat__Product_Category_Category_005,0.0,raw units
+XGBoost,cat__Product_Category_Category_001,0.0,raw units
+XGBoost,cat__Product_Category_Category_004,0.0,raw units
+XGBoost,cat__Product_Category_Category_003,0.0,raw units
+XGBoost,cat__Product_Category_Category_033,0.0,raw units
+XGBoost,num__lag_1,0.0,raw units
+XGBoost,cat__Product_Category_Category_032,0.0,raw units
+XGBoost,cat__Product_Category_Category_031,0.0,raw units
+XGBoost,cat__Product_Category_Category_030,0.0,raw units
+XGBoost,cat__Product_Category_Category_017,0.0,raw units
+XGBoost,cat__Product_Category_Category_016,0.0,raw units
+XGBoost,cat__Product_Category_Category_015,0.0,raw units
+XGBoost,cat__Product_Category_Category_018,0.0,raw units
+XGBoost,cat__Product_Category_Category_014,0.0,raw units
+XGBoost,cat__Product_Category_Category_019,0.0,raw units
+XGBoost,cat__Product_Category_Category_020,0.0,raw units
+XGBoost,cat__Product_Category_Category_021,0.0,raw units
+XGBoost,cat__Product_Category_Category_022,0.0,raw units
+XGBoost,cat__Product_Category_Category_023,0.0,raw units
+XGBoost,cat__Product_Category_Category_024,0.0,raw units
+XGBoost,cat__Product_Category_Category_025,0.0,raw units
+XGBoost,cat__Product_Category_Category_026,0.0,raw units
+XGBoost,cat__Product_Category_Category_027,0.0,raw units
+XGBoost,cat__Product_Category_Category_028,0.0,raw units
+XGBoost,cat__Product_Category_Category_029,0.0,raw units
+Random Forest,num__mean_364,124.41417368717967,partial-scaled target
+Random Forest,num__hist_mean,106.16831723472929,partial-scaled target
+Random Forest,num__mean_182,28.353415637052585,partial-scaled target
+Random Forest,num__age_days,22.913340741967225,partial-scaled target
+Random Forest,num__historical_week_volatility,18.79964227361555,partial-scaled target
+Random Forest,num__product_mean84,16.249747516300733,partial-scaled target
+Random Forest,num__product_mean182,10.8910037856925,partial-scaled target
+Random Forest,num__weekly_std26,9.376613763360282,partial-scaled target
+Random Forest,num__avg_positive_84,7.131575651810147,partial-scaled target
+Random Forest,num__week_sum_lag21,6.9487531990469575,partial-scaled target
+Random Forest,num__std_182,6.238087010717095,partial-scaled target
+Random Forest,num__weekly_ewm13,6.198350771347781,partial-scaled target
+Random Forest,num__tsb_size,6.095445744321322,partial-scaled target
+Random Forest,num__tsb_7,4.8072489936232445,partial-scaled target
+Random Forest,num__weekly_positive_avg13,4.7815382959568105,partial-scaled target
+Random Forest,num__weekly_std13,4.427567154551123,partial-scaled target
+Random Forest,num__annual_window28_mean,4.140765264017197,partial-scaled target
+Random Forest,num__std_84,4.109939135509276,partial-scaled target
+Random Forest,num__ewm_28,4.102080263856502,partial-scaled target
+Random Forest,num__ewm_84,3.7473955231597045,partial-scaled target
+Random Forest,num__mean_84,3.265396656124896,partial-scaled target
+Random Forest,num__weekly_q75_13,3.2437063059524713,partial-scaled target
+Random Forest,num__weekly_perm_cv13,2.815776730750449,partial-scaled target
+Random Forest,num__mean_14,2.711343217987007,partial-scaled target
+Random Forest,num__days_since_positive,2.4943373828709134,partial-scaled target
+Random Forest,num__tsb_occurrence,2.4688878496002995,partial-scaled target
+Random Forest,num__ratio_mean7_84,2.358258616702805,partial-scaled target
+Random Forest,num__mean_28,2.31896258784508,partial-scaled target
+Random Forest,num__std_28,2.262060882767682,partial-scaled target
+Random Forest,num__product_share84,2.128211771565113,partial-scaled target
+Random Forest,num__mean_56,2.0705141017644775,partial-scaled target
+Random Forest,num__product_mean28,2.0040626860525954,partial-scaled target
+Random Forest,num__ratio_mean28_182,1.993244137241103,partial-scaled target
+Random Forest,num__category_wh_mean28,1.9582075296928108,partial-scaled target
+Random Forest,num__weekly_lag_28,1.688916029838305,partial-scaled target
+Random Forest,num__weekly_lag_364,1.684277997989481,partial-scaled target
+Random Forest,num__hist_positive_rate,1.6285703615415423,partial-scaled target
+Random Forest,num__weekly_median13,1.575391035834783,partial-scaled target
+Random Forest,num__category_wh_trend28_182,1.4456829048077795,partial-scaled target
+Random Forest,num__week_sum_lag84,1.3229222424029046,partial-scaled target
+Random Forest,num__product_trend7_84,1.3041404822258733,partial-scaled target
+Random Forest,num__week_sum_lag42,1.2944567134105376,partial-scaled target
+Random Forest,num__rate_positive_182,1.2898208304187577,partial-scaled target
+Random Forest,num__product_share28,1.2589944202549226,partial-scaled target
+Random Forest,num__week_sum_lag182,1.238648069300421,partial-scaled target
+Random Forest,num__mean_7,1.2364588635431504,partial-scaled target
+Random Forest,num__last_positive_qty,1.149055092138058,partial-scaled target
+Random Forest,num__month_sin,1.1464957630917816,partial-scaled target
+Random Forest,num__rate_positive_84,1.0673260440905579,partial-scaled target
+Random Forest,num__week_sin,0.9500884952219069,partial-scaled target
+Random Forest,num__weekly_lag_7,0.811700906110287,partial-scaled target
+Random Forest,num__weekly_max13,0.7703168405834855,partial-scaled target
+Random Forest,cat__Product_Category_Category_019,0.7422092524900501,partial-scaled target
+Random Forest,num__std_7,0.731711999503179,partial-scaled target
+Random Forest,num__week_cos,0.7031793703992182,partial-scaled target
+Random Forest,num__product_mean7,0.6291611747433664,partial-scaled target
+Random Forest,num__week_sum_lag14,0.5685169329771437,partial-scaled target
+Random Forest,num__positive_days_28,0.405017435247005,partial-scaled target
+Random Forest,num__weekly_positive_rate13,0.3536327745281843,partial-scaled target
+Random Forest,cat__Warehouse_Whse_A,0.2938721149099592,partial-scaled target
+Random Forest,cat__Warehouse_Whse_J,0.2284685105649341,partial-scaled target
+Random Forest,num__month_cos,0.2277220929683581,partial-scaled target
+Random Forest,cat__Warehouse_Whse_S,0.2041659733042457,partial-scaled target
+Random Forest,cat__Warehouse_Whse_C,0.0981651429545445,partial-scaled target
+Random Forest,cat__Product_Category_Category_028,0.08949530232827385,partial-scaled target
+Random Forest,cat__Product_Category_Category_006,0.07018761512840105,partial-scaled target
+Random Forest,num__lag_14,0.06255586329836016,partial-scaled target
+Random Forest,num__lag_56,0.04659714602604271,partial-scaled target
+Random Forest,num__has_annual_lag,0.033800304625314206,partial-scaled target
+Random Forest,cat__Product_Category_Category_030,0.02867112462613454,partial-scaled target
+Random Forest,cat__Product_Category_Category_007,0.02584268429795127,partial-scaled target
+Random Forest,num__lag_7,0.023836373928476325,partial-scaled target
+Random Forest,num__lag_0,0.021486327373568977,partial-scaled target
+Random Forest,cat__Product_Category_Category_005,0.01367750966354778,partial-scaled target
+Random Forest,cat__Product_Category_Category_009,0.009188281514563726,partial-scaled target
+Random Forest,cat__Product_Category_Category_011,0.007957176803137199,partial-scaled target
+Random Forest,num__lag_28,0.007309577866594606,partial-scaled target
+Random Forest,cat__Product_Category_Category_023,0.006547203754623088,partial-scaled target
+Random Forest,cat__Product_Category_Category_032,0.005583546918085421,partial-scaled target
+Random Forest,cat__Product_Category_Category_012,0.004103336172105471,partial-scaled target
+Random Forest,cat__Product_Category_Category_024,0.003689744124496866,partial-scaled target
+Random Forest,cat__Product_Category_Category_021,0.002282619008042491,partial-scaled target
+Random Forest,cat__Product_Category_Category_020,0.0017603640099446598,partial-scaled target
+Random Forest,cat__Product_Category_Category_013,0.0010765091627973073,partial-scaled target
+Random Forest,cat__Product_Category_Category_022,0.0005505511375629014,partial-scaled target
+Random Forest,cat__Product_Category_Category_015,0.0002297140441118323,partial-scaled target
+Random Forest,cat__Product_Category_Category_008,0.00010459874449348339,partial-scaled target
+Random Forest,cat__Product_Category_Category_003,9.508996465340195e-05,partial-scaled target
+Random Forest,cat__Product_Category_Category_010,4.3833371161427634e-05,partial-scaled target
+Random Forest,cat__Product_Category_Category_026,2.9336447773999087e-06,partial-scaled target
+Random Forest,num__lag_1,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_025,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_033,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_029,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_031,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_014,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_016,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_004,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_002,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_001,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_027,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_017,0.0,partial-scaled target
+Random Forest,cat__Product_Category_Category_018,0.0,partial-scaled target
