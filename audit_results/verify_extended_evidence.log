@@ -1,0 +1,11 @@
+PASS: 9 original and 9 expanded paired intervals; all 225 settings; 2,777 weekly pattern rows.
+        Model      Benchmark  Delta_WAPE_pp     CI_low    CI_high  Weeks  Block_weeks  Replicates
+      XGBoost Seasonal Naive     -22.406548 -25.442274 -19.204813     51            4        2000
+      XGBoost Moving Average      -5.469459  -7.617688  -3.477704     51            4        2000
+      XGBoost            TSB      -3.979047  -5.727672  -2.087715     51            4        2000
+      XGBoost   TSB expanded       0.402631  -0.624004   1.526872     51            4        2000
+Random Forest Seasonal Naive     -18.975500 -21.853446 -15.732096     51            4        2000
+Random Forest Moving Average      -2.038410  -3.802571  -0.081275     51            4        2000
+Random Forest            TSB      -0.547999  -2.221681   1.582954     51            4        2000
+Random Forest   TSB expanded       3.833679   2.820736   5.126693     51            4        2000
+      XGBoost  Random Forest      -3.431049  -4.362922  -2.655376     51            4        2000

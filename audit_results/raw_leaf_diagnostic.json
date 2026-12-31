@@ -1,0 +1,13 @@
+{
+  "Test_N": 133475,
+  "Band_N": 42760,
+  "Modal_raw_209_58969_N": 36711,
+  "Modal_share_pct": 85.85360149672591,
+  "Distinct_leaf_vectors_in_modal": 1,
+  "Most_frequent_leaf_vector_N": 36711,
+  "Matching_train_N": 234195,
+  "Matching_train_positive_N": 101744,
+  "Matching_train_zero_N": 132451,
+  "Matching_train_mean": 25.334299087524414,
+  "max_abs_difference": 0.05000000004656613
+}

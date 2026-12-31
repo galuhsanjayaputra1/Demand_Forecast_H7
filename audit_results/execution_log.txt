@@ -1,0 +1,41 @@
+Environment: {'Python': '3.12.16', 'numpy': '2.3.5', 'pandas': '2.2.3', 'scikit-learn': '1.8.0', 'xgboost-cpu': '3.5.0', 'joblib': '1.5.3', 'matplotlib': '3.10.8', 'seaborn': '0.13.2', 'CPU_workers': 6, 'Random_seed': 42}
+Dataset SHA-256: 2bf973d5318637ae0cfbe78b363932e6c996ac47dcbbd8eab14798ae82cb6812
+start
+panel (639883, 76)
+retained XGBoost 1 fit 9.845396041870117
+retained XGBoost 5 fit 13.290767431259155
+retained XGBoost {'MAE': 5045.566954516765, 'RMSE': np.float64(33799.72589168562), 'WAPE_pct': np.float64(68.88570168619705), 'R2': 0.6909233133343854, 'Bias_pct': np.float64(-8.558557302878143)}
+retained Random Forest 2 fit 53.31643629074097
+retained Random Forest 3 fit 42.13899636268616
+retained Random Forest {'MAE': 5296.875792363764, 'RMSE': np.float64(33717.928140706805), 'WAPE_pct': np.float64(72.31675032574309), 'R2': 0.6924174784690977, 'Bias_pct': np.float64(2.6631800588093024)}
+                    Cohort      N          Component        Min        P25     Median         P75          Max        Mean  N_150_200  N_zero
+              All eligible 133475   XGBoost member 1   0.000000 209.589691 219.190918 1388.656860 2.036315e+06 7527.344238       55.0   104.0
+              All eligible 133475   XGBoost member 5   0.000000   1.943585   6.755739   54.379751 1.332517e+06 3378.989990     1881.0    76.0
+              All eligible 133475            XGBoost   0.383042 168.069734 177.028833 1149.997867 1.895556e+06 6697.673251    74185.0     0.0
+              All eligible 133475 Weighted raw share        NaN        NaN   0.995635         NaN          NaN    0.899100        NaN     NaN
+               Zero actual  66955   XGBoost member 1   0.000000 209.589691 209.589691  556.928223 6.751096e+05 2297.868896       39.0    14.0
+               Zero actual  66955   XGBoost member 5   0.000000   1.247568   3.573184   12.154663 4.720855e+05  132.116440      588.0    67.0
+               Zero actual  66955            XGBoost   0.383042 167.922164 168.701744  449.387485 5.815671e+05 1864.718322    42760.0     0.0
+               Zero actual  66955 Weighted raw share        NaN        NaN   0.997378         NaN          NaN    0.985830        NaN     NaN
+Zero actual; blend 150-200  42760   XGBoost member 1 187.448334 209.589691 209.589691  209.589691 2.497107e+02  211.661346       15.0     0.0
+Zero actual; blend 150-200  42760   XGBoost member 5   0.000000   0.825698   1.725740    3.691829 9.276472e+01    3.323002        0.0    67.0
+Zero actual; blend 150-200  42760            XGBoost 151.933506 167.836688 168.022758  168.538133 1.999508e+02  169.993669    42760.0     0.0
+Zero actual; blend 150-200  42760 Weighted raw share        NaN        NaN   0.997955         NaN          NaN    0.996090        NaN     NaN
+           Model      MASE     RMSSE  Band_n  Band_scaled_error_share_pct
+XGBoost member 1 26.673693 37.152557   42227                    68.594900
+XGBoost member 5  1.242175  8.035938   42227                     4.959081
+         XGBoost 21.448986 29.987461   42227                    68.300455
+   Random Forest  1.787904  8.020680   42227                    29.324403
+audit baseline complete
+leakage 2014-06-22 2628
+leakage 2015-06-21 2679
+leakage 2015-12-20 2716
+leakage 2016-12-18 2669
+dedup 1048575 926152 (639883, 76)
+deduplicated XGBoost 1 fit 9.199015140533447
+deduplicated XGBoost 5 fit 13.768255710601807
+deduplicated XGBoost {'MAE': 4891.446383180977, 'RMSE': np.float64(32902.180292054036), 'WAPE_pct': np.float64(72.10405941229344), 'R2': 0.6499148772394048, 'Bias_pct': np.float64(-8.459269870298195)}
+deduplicated Random Forest 2 fit 48.67216515541077
+deduplicated Random Forest 3 fit 42.36201333999634
+deduplicated Random Forest {'MAE': 5256.940864980194, 'RMSE': np.float64(32976.11434308756), 'WAPE_pct': np.float64(77.49175739895276), 'R2': 0.6483397662885837, 'Bias_pct': np.float64(5.081166677494501)}
+all audits done

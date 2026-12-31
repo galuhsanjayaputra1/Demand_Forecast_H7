@@ -1,0 +1,25 @@
+Row-level forecast vs aggregated-week calculation: PASS (133,475 rows).
+        Model      Benchmark  Delta_WAPE_pp     CI_low    CI_high  Weeks  Block_weeks  Replicates
+      XGBoost Seasonal Naive     -22.406548 -25.442274 -19.204813     51            4        2000
+      XGBoost Moving Average      -5.469459  -7.617688  -3.477704     51            4        2000
+      XGBoost            TSB      -3.979047  -5.727672  -2.087715     51            4        2000
+      XGBoost      TSB tuned      -1.386425  -2.799696   0.213665     51            4        2000
+Random Forest Seasonal Naive     -18.975500 -21.853446 -15.732096     51            4        2000
+Random Forest Moving Average      -2.038410  -3.802571  -0.081275     51            4        2000
+Random Forest            TSB      -0.547999  -2.221681   1.582954     51            4        2000
+Random Forest      TSB tuned       2.044623   0.712344   3.775452     51            4        2000
+      XGBoost  Random Forest      -3.431049  -4.362922  -2.655376     51            4        2000
+Calculated from the 51 weekly sums supplied with the release.
+        Model      Benchmark  Delta_WAPE_pp     CI_low    CI_high  Weeks  Block_weeks  Replicates
+      XGBoost Seasonal Naive     -22.406548 -25.442274 -19.204813     51            4        2000
+      XGBoost Moving Average      -5.469459  -7.617688  -3.477704     51            4        2000
+      XGBoost            TSB      -3.979047  -5.727672  -2.087715     51            4        2000
+      XGBoost      TSB tuned      -1.386425  -2.799696   0.213665     51            4        2000
+Random Forest Seasonal Naive     -18.975500 -21.853446 -15.732096     51            4        2000
+Random Forest Moving Average      -2.038410  -3.802571  -0.081275     51            4        2000
+Random Forest            TSB      -0.547999  -2.221681   1.582954     51            4        2000
+Random Forest      TSB tuned       2.044623   0.712344   3.775452     51            4        2000
+      XGBoost  Random Forest      -3.431049  -4.362922  -2.655376     51            4        2000
+All five earlier intervals match at manuscript precision (0.001 percentage points). Tiny CSV roundtrip differences are below 0.000001 pp.
+Weekly sums replay matches all nine intervals to numerical precision.
+Changed notebook evaluation cell executed successfully in fresh IPython, using previous successful refit outputs.

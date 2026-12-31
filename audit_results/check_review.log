@@ -1,0 +1,8 @@
+3.12.16 2.2.3 2.3.5 1.8.0 3.5.0
+Weekly pattern counts: {'Lumpy': 1868, 'Intermittent': 270, 'Erratic': 510, 'Smooth': 95, 'Insufficient': 34} total 2777
+Constructing features
+panel (639883, 76)
+Raw predictions reproduce published refit; max abs diff 0.05000000004656613
+Band N 42760 Modal raw N 36711 Distinct full leaf vectors 1 Largest leaf vector 36711
+Train matching top leaf vector n/positive/zero/mean 234195 101744 132451 25.334299087524414
+{'Test_N': 133475, 'Band_N': 42760, 'Modal_raw_209_58969_N': 36711, 'Modal_share_pct': np.float64(85.85360149672591), 'Distinct_leaf_vectors_in_modal': 1, 'Most_frequent_leaf_vector_N': 36711, 'Matching_train_N': 234195, 'Matching_train_positive_N': 101744, 'Matching_train_zero_N': 132451, 'Matching_train_mean': 25.334299087524414, 'max_abs_difference': 0.05000000004656613}
