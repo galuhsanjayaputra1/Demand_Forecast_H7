@@ -6,3 +6,11 @@ audit_outputs/
 __pycache__/
 .venv/
 .ipynb_checkpoints/
+
+# Reproduction output / private source data
+audit_outputs/
+audit_figures/
+Dataset.zip
+*.joblib
+__pycache__/
+.venv/
